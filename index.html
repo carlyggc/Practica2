@@ -1,62 +1,84 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carla Gabriela Garcia Cruz</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <h1>Carla Gabriela Garcia Cruz</h1>
+    <p>“Transformando ideas en acción”</p>
+  </header>
 
-    <title>Document</title>
-  </head>
-  <body>
-    <header>
-      <h1>Carla Gabriela Garcia Cruz</h1>
-      <p>“Transformando ideas en acción”</p>
-    </header>
-    <nav>
-      <a href="#sobreMi">Sobre Mi</a>
-      <a href="#habilidades">Habilidades</a>
-      <a href="#proyectos">Proyectos</a>
-      <a href="#contacto">Contacto</a>
-    </nav>
-    <main>
-      <section id="sobreMi">
-        <h2>Sobre Mi</h2>
+  <nav>
+    <a href="#sobreMi">Sobre Mi</a>
+    <a href="#habilidades">Habilidades</a>
+    <a href="#proyectos">Proyectos</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
 
-        <img src="/imagenes/yo.jpg" alt="" /> <br /><br />
-        <h2>Formacion</h2>
+  <main>
+    <section id="sobreMi">
+      <h2>Sobre Mi</h2>
+      <div class="foto-perfil">
+        <img src="/imagenes/yo.jpg" alt="Foto de Carla Gabriela Garcia Cruz">
+      </div>
+      <div class="sobre-mi-texto">
+        <h3>Formación</h3>
         <ul>
-          <li>Lic. Ingenieria Civil UAJMS</li>
-          <li>Curso Cisco de Redes de computadora</li>
+          <li>Lic. Ingeniería Civil - UAJMS</li>
+          <li>Curso Cisco de Redes de Computadora</li>
         </ul>
-      </section>
-      <section id="habilidades">Habilidades</section>
+      </div>
+    </section>
+
+    <section id="habilidades">
+      <h2>Habilidades</h2>
       <ul>
         <li>Curso de Java (Nivel intermedio)</li>
         <li>Curso de mantenimiento de computadoras</li>
         <li>Conocimientos en lenguaje C++</li>
-        
       </ul>
-      <section id="proyectos">Proyectos
-        <ul>
-            <li>pagina web compra de materiales de construccion</li>
-            <li>app para celular horarios escolares</li>
-            
-        </ul>
-      </section>
-      <section id="contacto">
-        Contacto
-        <a href="https://github.com/carlyggc"
-          ><img src="/imagenes/github.png" alt=""
-        /></a>
-        <a href=""><img src="/imagenes/whatssap.png" alt="" /></a>
-        <a href="https://www.facebook.com/"
-          ><img src="/imagenes/facebook.png" alt=""
-        /></a>
-        <a
-          href="https://www.linkedin.com/feed/?trk=guest_homepage-basic_google-one-tap-submit"
-          ><img src="/imagenes/linkedin.png" alt=""
-        /></a>
-      </section>
-    </main>
-    <footer>Carla Gabriel Garcia Cruz © 2025</footer>
-  </body>
+    </section>
+
+    <section id="proyectos">
+      <h2>Proyectos</h2>
+      <div class="proyectos-container">
+        <div class="proyecto-card">
+          <h3>Página web de materiales de construcción</h3>
+          <p>Plataforma para compra en línea de materiales para construcción.</p>
+          <button class="ver-mas-btn">Ver más</button>
+        </div>
+        <div class="proyecto-card">
+          <h3>App de horarios escolares</h3>
+          <p>Aplicación móvil para gestión de horarios y tareas escolares.</p>
+          <button class="ver-mas-btn">Ver más</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <a href="https://github.com/carlyggc" target="_blank">
+        <img src="/imagenes/github.png" alt="GitHub">
+      </a>
+      <a href="https://wa.me/59178765432" target="_blank">
+        <img src="/imagenes/whatssap.png" alt="WhatsApp">
+      </a>
+      <a href="https://www.facebook.com/carla.garciacruz.92" target="_blank">
+        <img src="/imagenes/facebook.png" alt="Facebook">
+      </a>
+      <a href="https://www.linkedin.com/in/carlyggc" target="_blank">
+        <img src="/imagenes/linkedin.png" alt="LinkedIn">
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    Carla Gabriela Garcia Cruz © 2025
+  </footer>
+</body>
 </html>
